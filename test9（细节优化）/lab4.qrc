@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/login1.png</file>
+        <file>res/logout.png</file>
+        <file>res/logout1.png</file>
+        <file>res/return.png</file>
+        <file>res/return1.png</file>
+        <file>res/delete.png</file>
+        <file>res/edit.png</file>
+        <file>res/new.png</file>
+        <file>res/search.png</file>
+    </qresource>
+</RCC>
